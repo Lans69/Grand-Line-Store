@@ -1,0 +1,311 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+    background: #091b30;
+    min-height: 100vh;
+    padding-bottom: 70px;
+}
+
+header{
+    background: url('../image/background.jpeg') center / cover no-repeat;
+    width: 100%;
+    height: 227px;
+    display: flex;
+    flex-direction: row;
+}
+
+.flex_header{
+    width: 350px;
+    margin: 30px auto 0 auto;
+    display: flex;
+    justify-content: space-around;
+    gap: 16px;
+}
+
+.flex_title_header{
+    display: flex;
+    flex-direction: column;
+}
+
+.flex_title_header h2{
+    color: #c4bdab;
+    /*font-weight: bold;*/
+}
+
+.flex_title_header p{
+    font-size: 12px;
+    color: rgb(144, 154, 171);
+    margin-top:7px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+
+.helm{
+    width: 60px;
+    height: 65px;
+    display: inline-block;
+}
+
+.border_push{
+    background: rgba(13, 37, 66, 0.5);
+    width: 60px;
+    height: 54px;
+    padding: 10px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.push{
+    width: 25px;
+    height: 27px;
+    display: block;
+}
+
+
+main{
+    width: 100%;
+}
+
+.sea{
+    width: 100%;
+    max-width: 350px;
+    margin: -50px auto 0 ;
+    display: flex;
+}
+
+.user_avatar{
+    display: inline-block;
+    border-radius: 50%;
+    border: 3px solid #f2d36f;
+    width: 123px;
+    height: 123px;
+    position: absolute;
+    margin-top: -55px;
+    z-index: 100;
+}
+
+.user_avatar img{
+    width: 100%;
+
+}
+
+.back_panel_user{
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    background: rgba(9, 27, 48, 0.5);
+    border-radius: 25px;
+    padding: 14px 18px 0 100px;
+}
+
+.title_user{
+    border-radius: 30px;
+    color: #081e37;
+    width: 100%;
+    margin-left: 50px;
+}
+
+.title_user img{
+    width: 17px;
+    height: 16px;
+}
+
+.title_user h3{
+    color: #b6b8bb;
+}
+
+.title_user p{
+    color: #55657a;
+    margin-top: 9px;
+    font-size: 14px;
+}
+
+.progres{
+    width: 360px;
+    margin: 25px auto 0;
+    background: rgb(15, 48, 82);
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px;
+    padding: 10px 19px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.flex_progres_title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flex_progres_title h1{
+    letter-spacing: 0.02em;
+    color: #ccced0;
+}
+
+.flex_progres_title h2{
+    color: rgb(169, 175, 184);
+}
+
+.progresbar{
+    margin-top: 10px;
+}
+
+hr{
+    height: 18px;
+    border-radius: 25px;
+    border: none;
+}
+
+.left_bar{
+    position: absolute;
+    width: 50%;
+    background-color: rgb(252, 215, 101);
+
+}
+
+.right_bar{
+    width: 100%;
+    background-color: rgb(58, 97, 135, 0.7);
+}
+
+.progres p{
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: #828c9c;
+}
+
+.quantity_figure{
+    width: 100%;
+    margin-top: 12px;
+
+}
+
+.flex_figure{
+    width: 360px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.flex_figure img{
+    display: block;
+    width: 53px;
+    height: 52px;
+    margin: 9px 13px;
+}
+
+.flex_figure_div{
+    display: flex;
+    border-radius: 15px;
+    background: #112d4b;
+    width: 49%;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+
+}
+
+.flex_figure_div_side{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex_figure_div_side p{
+    font-size: 12px;
+    font-weight: normal;
+    color: #828a9a;
+}
+
+.flex_figure_div_side h2{
+    font-size: 24px;
+    font-weight: bold;
+    color: #bcbfc4;
+    letter-spacing: 0.1em;
+}
+
+.quantity_figure hr{
+    background-color: #193656;
+    width: 360px;
+    margin: 10px auto 0 ;
+    height: 2px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.my_figure{
+    width: 360px;
+    margin: 20px auto 0 auto;
+}
+
+.flex_header_list_figure{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex_header_list_figure img{
+    width: 14px;
+    height: 13px;
+    display: inline-block;
+    margin-left: 7px;
+}
+
+.flex_header_list_figure h3{
+    font-size: 19px;
+    font-weight: bold;
+    color: #bababd;
+}
+
+.flex_header_list_figure p{
+    font-size: 13px;
+    font-weight: bold;
+    color: #8f949e;
+    margin-left: auto;
+}
+
+.flex_list_figure{
+    width: 360px;
+    height: 220px;
+    margin: 25px auto 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.item_figure{
+    width: 32%;
+    height: 102px;
+    background-color: #193656;
+    border-radius: 18px;
+}
+
+.item_figure img{
+    width: 100%;
+    height: 100px;
+    display: block;
+}
+
+
+/*Хз ишная хуйня*/
+footer{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 65px;
+  background: #0d2542; /* Фон панели, чтобы сквозь нее не просвечивал текст */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 100;
+}
+
