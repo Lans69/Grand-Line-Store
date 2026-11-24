@@ -274,6 +274,7 @@ hr{
 .flex_list_figure{
     width: 360px;
     height: 220px;
+    min-height: 260px;
     margin: 25px auto 0;
     display: flex;
     flex-direction: row;
@@ -283,7 +284,7 @@ hr{
 
 .item_figure{
     width: 32%;
-    height: 102px;
+    height: 115px;
     background-color: #193656;
     border-radius: 18px;
 }
@@ -302,10 +303,39 @@ footer{
   left: 0;
   width: 100%;
   height: 65px;
-  background: #0d2542; /* Фон панели, чтобы сквозь нее не просвечивал текст */
+  background: url('../image/background_footer.jpg') center / cover no-repeat; /* Фон панели, чтобы сквозь нее не просвечивал текст */
   display: flex;
   justify-content: space-around;
   align-items: center;
   z-index: 100;
+}
+
+.flex_menu{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    background-color: #0b1f37;
+    height: 60px;
+    border-radius: 20px;
+}
+
+.flex_menu img{
+    width: 25px;
+    height: 26px;
+    display: block;
+}
+
+.flex_menu p{
+    font-size: 12px;
+    color: #808996;
+    margin-top: 5px;
+}
+
+.flex_menu div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
 }
 
