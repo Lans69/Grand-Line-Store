@@ -1,0 +1,43 @@
+header{
+    background: url('../image/background_profile11.jpeg') center / cover no-repeat;
+    height: 320px;
+    width: 100%;
+}
+
+.flex_header{
+    justify-content: space-between;
+    margin: 10px auto 0;
+}
+
+.flex_title_header{
+    align-items: center;
+    flex-direction: row;
+    gap: 5px;
+    margin-left: 40px;
+    height: 65px;
+}
+
+.flex_title_header h2{
+    text-align: center;
+}
+
+.option{
+    display: block;
+    width: 46px;
+    height: 46px;
+}
+
+.user_avatar {
+    margin: 80px 0 0 108px;
+    width: 170px;
+    height: 170px;
+}
+
+.user_avatar h3{
+    color: #b6b8bb;
+}
+
+.crown{
+    width: 17px;
+    height: 17px;
+}
