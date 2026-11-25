@@ -275,25 +275,40 @@ hr{
     width: 360px;
     height: 220px;
     min-height: 260px;
-    margin: 25px auto 0;
+    margin: 20px auto 0;
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
     flex-wrap: wrap;
+    gap: 5px;
 }
 
 .item_figure{
     width: 32%;
-    height: 115px;
-    background-color: #193656;
-    border-radius: 18px;
+    height: 125px;
+    background-color: #f8eada;
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
 }
 
-.item_figure img{
+.item_figure button{
     width: 100%;
-    height: 100px;
-    display: block;
+    border-radius: ;
+    border: none;
 }
+
+.item_figure span{
+    align-items: center;
+    margin:5px 10px 0 0;
+    font-size: 12px;
+    font-weight: 600;
+}
+.item_figure img{
+    width: 90px;
+    height: 90px;
+    display: block;
+    align-items: center;
+}   
 
 
 /*Хз иишная хуйня*/
@@ -303,22 +318,23 @@ footer{
   left: 0;
   width: 100%;
   height: 90px;
-  background: url('../image/background_footer11.jpeg') center / cover no-repeat; /* Фон панели, чтобы сквозь нее не просвечивал текст */
+  background: url('../image/background_footer.png') top center / cover no-repeat; /* Фон панели, чтобы сквозь нее не просвечивал текст */
   display: flex;
-    padding: 0 12px;
+  padding: 0 12px;
   align-items: center;
   z-index: 100;
+  padding-top: 20px;
 }
+
 
 .flex_menu{
     display: flex;
     justify-content: space-around;
     align-items: center;
     width: 100%;
-    height: 72px;
+    height: 55px;
     background-color: #0b1f37;
-    border-radius: 20px;
-    /*margin: auto 0;*/
+    border-radius: 15px;
 }
 
 .flex_menu img{
@@ -339,5 +355,7 @@ footer{
     align-items: center;
     justify-content: center;
     gap: 5px;
+    margin-top: 5px;
 }
+
 
