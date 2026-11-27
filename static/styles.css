@@ -92,7 +92,7 @@ main{
 }
 
 
-.user_avatar img{
+.user_avatar_icon{
     width: 100%;
 
 }
@@ -159,7 +159,7 @@ main{
     margin-top: 10px;
 }
 
-hr{
+.underline_quantity_figure{
     height: 18px;
     border-radius: 25px;
     border: none;
@@ -275,7 +275,7 @@ hr{
 .flex_list_figure{
     width: 360px;
     height: 220px;
-    min-height: 260px;
+    max-height: 260px;
     margin: 20px auto 0;
     display: flex;
     flex-direction: row;
