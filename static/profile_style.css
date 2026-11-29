@@ -158,6 +158,10 @@ header{
     width: 360px;
 }
 
+.flex_trade{
+    min-height: 150px;
+}
+
 .flex_trade_banner{
     display: flex;
     flex-direction: row;

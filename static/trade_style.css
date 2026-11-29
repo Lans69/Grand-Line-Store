@@ -1,0 +1,257 @@
+header{
+    background: url('../image/background.jpeg') center / cover no-repeat;
+    position: relative;
+    height: 250px;
+}
+
+.banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  /* Плавное затемнение слева и сверху, оставляющее корабль справа открытым */
+  background: linear-gradient(
+    115deg,
+    rgba(13, 27, 42, 0.92) 0%,
+    rgba(13, 27, 42, 0.75) 55%,
+    rgba(13, 27, 42, 0.25) 100%
+  );
+  z-index: 1;
+}
+
+.flex_wrapper {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 360px;
+    z-index: 2;
+}
+
+.arrow_back{
+    width: 38px;
+    height: 38px;
+}
+
+.helm{
+    width: 50px;
+    height: 50px;
+}
+
+
+.flex_title{
+    display: flex;
+    margin: 10px auto 40px auto;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.flex_title h2{
+    color: #aba9a0;
+    font-weight: normal;
+}
+
+.wrapper_title{
+    display: flex;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+
+.flex_header_under_title h1{
+    color: #c4c6c9;
+}
+
+.flex_header_under_title p{
+    color: #818d9e;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.flex_under_title{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.flex_button{
+    width: 360px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flex_button button{
+    width: 49%;
+    height: 50px;
+    border: none;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.flex_button span{
+    font-size: 15px;
+    border-radius: 50%;
+    padding: 1px 5px;
+    color: #fff;
+    width: 22px;
+    height: 21px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #112841;
+}
+
+.left_button{
+    background-color: #f3be5a;
+    color: #5f5238;
+}
+
+.right_button{
+    background-color: #26374b;
+    color: #a1a6ac;
+    box-shadow: 10px 10px 50px #1a1a1a;
+}
+
+.trade{
+    display: flex;
+    flex-direction: column;
+    width: 360px;
+    margin: 20px auto;
+    background-color: #f0e3d5;
+    border-radius: 10px;
+    border: 1px solid #b8b4b2;
+}
+
+.header_trade{
+    display: flex;
+    flex-direction: row;
+    /*justify-content: space-between;*/
+    align-items: center;
+    width: 320px;
+    margin: 15px auto;
+    gap: 10px;
+}
+
+.avatar_user{
+    width: 47px;
+    height: 47px;
+}
+
+.chat{
+    width: 24px;
+    height: 26px;
+    margin-left: auto;
+}
+
+.header_trade_title{
+    display: flex;
+    flex-direction: column;
+}
+
+.header_trade_title h4{
+    color: #687185;
+}
+
+.header_trade_title p{
+    font-size: 13px;
+}
+
+.flex_trade_product{
+    display: flex;
+    flex-direction: row;
+    width: 320px;
+    margin: 0 auto 15px auto;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+
+}
+
+.trade_product{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    align-items: center;
+}
+
+.trade_product p{
+    font-size: 13px;
+    margin-top: 7px;
+    font-weight: 600;
+    color: #656669;
+}
+
+.trade_product span{
+    margin-top: auto;
+    font-size: 15px;
+    font-weight: bold;
+    color: #7b7a7a;
+    /*margin-left: -25px;*/
+}
+
+.trade_product img{
+    width: 80%;
+    height: auto;
+    display: block;
+}
+
+.icon_trade_product{
+    background-color: #f9ecdc;
+    border-radius: 10px;
+    border: 1px solid #b9a99b;
+    display: flex;
+    justify-content: center;
+}
+
+.trade_icon{
+    width: 30px;
+    height: 30px;
+}
+
+.button_trade{
+    display: flex;
+    width: 320px;
+    margin: 0 auto 15px auto;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.button_trade button{
+    width: 45%;
+    border: none;
+    border-radius: 15px;
+    height: 40px;
+    font-size: 16px;
+}
+
+.button_trade button img{
+    display: inline-flex;
+}
+
+.accept_btn_img{
+    width: 21px;
+    height: 16px;
+}
+
+.cancel_btn_img{
+    width: 16px;
+    height: 17px;
+}
+
+.accept_btn{
+    background-color: #318f54;
+}
+
+.cancel_btn{
+    background-color: #ba474a;
+}
+
+
+
+
+
+
+
