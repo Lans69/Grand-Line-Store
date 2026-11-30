@@ -157,6 +157,7 @@ main{
 
 .progresbar{
     margin-top: 10px;
+    width: 322px;
 }
 
 .underline_quantity_figure{
@@ -169,12 +170,17 @@ main{
     position: absolute;
     width: 50%;
     background-color: rgb(252, 215, 101);
-
+    height: 19px;
+    border-radius: 25px;
+    border: none;
 }
 
 .right_bar{
     width: 100%;
     background-color: rgb(58, 97, 135, 0.7);
+    height: 18px;
+    border-radius: 25px;
+    border: none;
 }
 
 .progres p{
@@ -244,6 +250,7 @@ main{
 .my_figure{
     width: 360px;
     margin: 20px auto 0 auto;
+    height: 320px;
 }
 
 .flex_header_list_figure{
