@@ -365,12 +365,13 @@ footer{
 
 .flex_menu{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     width: 100%;
     height: 55px;
     background-color: #0b1f37;
     border-radius: 15px;
+    margin: 0 auto;
 }
 
 .flex_menu img{
@@ -379,19 +380,35 @@ footer{
     display: block;
 }
 
-.flex_menu p{
+.flex_menu span{
     font-size: 12px;
     color: #808996;
     margin: 0;
 }
 
-.flex_menu div{
+.flex_menu ul{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 10%;
+}
+
+.flex_menu li{
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 5px;
     margin-top: 5px;
 }
+
+.flex_menu li a{
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
 
 

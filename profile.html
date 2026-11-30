@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="styles.css" rel="stylesheet">
-    <link href="profile_style.css" rel="stylesheet">
+    <link href="style/styles.css" rel="stylesheet">
+    <link href="style/profile_style.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
@@ -16,19 +16,19 @@
         <div class="flex_header">
 
             <div class="flex_title_header">
-                <img src="../image/helm.png" alt="icon" class="helm">
+                <img src="image/helm.png" alt="icon" class="helm">
                 <h2>GRAND LINE <br> STORE</h2>
             </div>
 
-            <img src="../image/option.png" alt="оповещение" class="option">
+            <img src="image/option.png" alt="оповещение" class="option">
         </div>
 
         <div class="user_avatar">
-            <img src="../image/avatar_luffy.png" alt="useravatar" class="user_avatar_icon">
+            <img src="image/avatar_luffy.png" alt="useravatar" class="user_avatar_icon">
 
             <h2>
                 UserName
-                <img src="../image/crown.png" alt="crown" class="crown">
+                <img src="image/crown.png" alt="crown" class="crown">
             </h2>
             <p>Настоящий пират коллекции!</p>
         </div>
@@ -39,19 +39,19 @@
         <section class="flex_figure_stats">
 
                 <div class="flex_figure_stats_item">
-                    <img src="../image/sum_figur.png" alt="sum">
+                    <img src="image/sum_figur.png" alt="sum">
                     <h3>Всего</h3>
                     <h2>87</h2>
                 </div>
 
                 <div class="flex_figure_stats_item">
-                    <img src="../image/collect.png" alt="collect">
+                    <img src="image/collect.png" alt="collect">
                     <h3>Собрано</h3>
                     <h2>12/24</h2>
                 </div>
 
                 <div class="flex_figure_stats_item">
-                    <img src="../image/progres.png" alt="progres">
+                    <img src="image/progres.png" alt="progres">
                     <h3>Прогресс</h3>
                     <h2>50%</h2>
                 </div>
@@ -66,24 +66,24 @@
 
                 <h3>Мои фигурки</h3>
                 <p>Все</p>
-                <img src="../image/arrow.png" alt="arrow">
+                <img src="image/arrow.png" alt="arrow">
 
             </div>
 
             <div class="flex_list_figure">
 
                 <div class="flex_item_collect">
-                    <img src="../figure/VS378.png" alt="фигурка">
+                    <img src="figure/VS378.png" alt="фигурка">
                     <p>x1</p>
                 </div>
 
                 <div class="flex_item_collect">
-                    <img src="../figure/VS377.png" alt="фигурка">
+                    <img src="figure/VS377.png" alt="фигурка">
                     <p>x1</p>
                 </div>
 
                 <div class="flex_item_collect">
-                    <img src="../figure/VS379.png" alt="фигурка">
+                    <img src="figure/VS379.png" alt="фигурка">
                     <p>x1</p>
                 </div>
 
@@ -105,20 +105,20 @@
 
                 <h3>Последние трейды</h3>
                 <p>Все</p>
-                <img src="../image/arrow.png" alt="arrow">
+                <img src="image/arrow.png" alt="arrow">
 
             </div>
 
             <div class="flex_trade_banner">
                 
                 <div class="sender">
-                    <img src="../icon/sender.png">
+                    <img src="icon/sender.png">
                 </div>
 
-                <img src="../icon/arrow.png" class="arrow_trade">
+                <img src="icon/arrow.png" class="arrow_trade">
 
                 <div class="recipient">
-                   <img src="../icon/recepient.png">
+                   <img src="icon/recepient.png">
                 </div>
 
                 <div class="status">
@@ -132,29 +132,38 @@
     </main>
 
     <footer>
-        <div class="flex_menu">
+            <nav class="flex_menu">
 
-                <div>
-                    <img src="../image/menu_collect.png">
-                    <p>Коллекция</p>
-                </div>
+                <ul>
+                    <li>
+                        <a href="index.html">
+                            <img src="image/menu_collect.png" alt="">
+                            <span>Коллекция</span>
+                        </a>
+                    </li>
 
-                 <div>
-                    <img src="../image/menu_trade.png">
-                    <p>Трейды</p>
-                </div>
+                    <li>
+                        <a href="trade_page.html">
+                            <img src="image/menu_trade.png" alt="">
+                            <span>Трейды</span>
+                        </a>
+                    </li>
 
-                 <div>
-                    <img src="../image/menu_whishlist.png">
-                    <p>Вишлист</p>
-                </div>
+                   <li>
+                        <a href="whishlist.html">
+                            <img src="image/menu_whishlist.png" alt="">
+                            <span>Вишлист</span>
+                        </a>
+                    </li>
 
-                 <div>
-                    <img src="../image/menu_profile.png">
-                    <p>Профиль</p>
-                </div>
-
-        </div>
+                    <li>
+                        <a href="profile.html">
+                            <img src="image/menu_profile.png" alt="">
+                            <span>Профиль</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
     </footer>
 </body>
 </html>

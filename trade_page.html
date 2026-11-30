@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="styles.css" rel="stylesheet">
-    <link href="profile_style.css" rel="stylesheet">
-    <link href="trade_style.css" rel="stylesheet">
+    <link href="style/styles.css" rel="stylesheet">
+    <link href="style/profile_style.css" rel="stylesheet">
+    <link href="style/trade_style.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
@@ -17,15 +17,15 @@
         <div class="flex_wrapper">
 
             <div class="flex_title">
-                <img src="../image/arrow_back.png" alt="назад" class="arrow_back">
+                <img src="image/arrow_back.png" alt="назад" class="arrow_back">
 
                 <div class="wrapper_title">
-                    <img src="../image/helm.png" alt="helm" class="helm">
+                    <img src="image/helm.png" alt="helm" class="helm">
                     <h2>GRAND LINE<br> COLLECT</h2>
                 </div>
 
                 <div class="border_push">
-                    <img src="../image/push.png" alt="push" class="push">
+                    <img src="image/push.png" alt="push" class="push">
                 </div>
             </div>
 
@@ -48,14 +48,14 @@
 
             <div class="header_trade">
 
-                <img src="../image/avatar_send.png" alt="аватар отправителя" class="avatar_user">
+                <img src="image/avatar_send.png" alt="аватар отправителя" class="avatar_user">
 
                 <div class="header_trade_title">
                     <h4>UserName</h4>
                     <p>2 мин. назад</p>
                 </div>
 
-                <img src="../image/chat.png" alt="chat" class="chat">
+                <img src="image/chat.png" alt="chat" class="chat">
             </div>
 
             <div class="flex_trade_product">
@@ -63,7 +63,7 @@
                 <div class="trade_product">
 
                     <div class="icon_trade_product">
-                        <img src="../figure/VS377.png" alt="icon">
+                        <img src="figure/VS377.png" alt="icon">
                         <span>x1</span>
                     </div>
 
@@ -71,11 +71,11 @@
 
                 </div>
 
-                <img src="../image/trade_icon.png" alt="trade_icon" class="trade_icon">
+                <img src="image/trade_icon.png" alt="trade_icon" class="trade_icon">
 
                 <div class="trade_product">
                     <div class="icon_trade_product">
-                        <img src="../figure/VS378.png" alt="icon">
+                        <img src="figure/VS378.png" alt="icon">
                         <span>x1</span>
                     </div>
                     <p>Их предложение</p>
@@ -84,8 +84,8 @@
             </div>
 
             <div class="button_trade">
-                <button class="accept_btn"><img src="../image/accept.png" alt="Принять" class="accept_btn_img"> Принять</button>
-                <button class="cancel_btn"><img src="../image/cancel.png" alt="Отклонить" class="cancel_btn_img"> Отклонить</button>
+                <button class="accept_btn"><img src="image/accept.png" alt="Принять" class="accept_btn_img"> Принять</button>
+                <button class="cancel_btn"><img src="image/cancel.png" alt="Отклонить" class="cancel_btn_img"> Отклонить</button>
             </div>
 
         </div>
@@ -93,31 +93,39 @@
     </section>
 
     <footer>
-        <div class="flex_menu">
+            <nav class="flex_menu">
 
-                <div>
-                    <img src="../image/menu_collect.png">
-                    <p>Коллекция</p>
-                </div>
+                <ul>
+                    <li>
+                        <a href="index.html">
+                            <img src="image/menu_collect.png" alt="">
+                            <span>Коллекция</span>
+                        </a>
+                    </li>
 
-                 <div>
-                    <img src="../image/menu_trade.png">
-                    <p>Трейды</p>
-                </div>
+                    <li>
+                        <a href="trade_page.html">
+                            <img src="image/menu_trade.png" alt="">
+                            <span>Трейды</span>
+                        </a>
+                    </li>
 
-                 <div>
-                    <img src="../image/menu_whishlist.png">
-                    <p>Вишлист</p>
-                </div>
+                   <li>
+                        <a href="whishlist.html">
+                            <img src="image/menu_whishlist.png" alt="">
+                            <span>Вишлист</span>
+                        </a>
+                    </li>
 
-                 <div>
-                    <img src="../image/menu_profile.png">
-                    <p>Профиль</p>
-                </div>
-
-        </div>
+                    <li>
+                        <a href="profile.html">
+                            <img src="image/menu_profile.png" alt="">
+                            <span>Профиль</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
     </footer>
-
 
 </body>
 </html>
