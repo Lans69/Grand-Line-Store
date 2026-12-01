@@ -158,12 +158,7 @@ main{
 .progresbar{
     margin-top: 10px;
     width: 322px;
-}
-
-.underline_quantity_figure{
-    height: 18px;
-    border-radius: 25px;
-    border: none;
+    position: relative;
 }
 
 .left_bar{
@@ -182,6 +177,13 @@ main{
     border-radius: 25px;
     border: none;
 }
+
+.underline_quantity_figure{
+    height: 18px;
+    border-radius: 25px;
+    border: none;
+}
+
 
 .progres p{
     margin-top: 15px;
@@ -356,10 +358,9 @@ footer{
   height: 90px;
   background: url('../image/background_footer.png') top center / cover no-repeat; /* Фон панели, чтобы сквозь нее не просвечивал текст */
   display: flex;
-  padding: 0 12px;
+  padding: 20px 12px 0 12px;
   align-items: center;
   z-index: 100;
-  padding-top: 20px;
 }
 
 
