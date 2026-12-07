@@ -1,12 +1,17 @@
+from typing import List
+
 from django.shortcuts import render
 from rest_framework.response import Response
-from rest_framework.decorators import api_view
+from rest_framework.generics import ListAPIView
 
-# Create your views here.
-@api_view(['GET'])
-def index(request):
-    return Response({
-        'message': 'Hello, world!',
-    })
+from .models import Figure, CollectionItem
+from .serializers import FigureSerializer, CollectionSerializer
 
 
+class FigureListView(ListAPIView):
+    queryset = Figure.objects.all()
+    serializer_class = FigureSerializer
+
+class CollectionItemView(ListAPIView):
+    queryset = CollectionItem.objects.all()
+    serializer_class = CollectionSerializer

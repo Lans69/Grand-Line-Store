@@ -1,7 +1,7 @@
-from .views import index
 from django.urls import path
+from .views import *
 
 urlpatterns = [
-    path('', index),
-
+    path('figures/', FigureListView.as_view()),
+    path('collection/', CollectionItemView.as_view())
 ]

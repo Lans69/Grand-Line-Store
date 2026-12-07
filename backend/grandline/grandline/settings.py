@@ -40,6 +40,7 @@ INSTALLED_APPS = [
 
     'rest_framework',
     'grandstore',
+    'django_extensions',
 ]
 
 MIDDLEWARE = [
