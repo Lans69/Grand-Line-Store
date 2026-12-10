@@ -20,7 +20,15 @@ class CollectionSerializer(serializers.ModelSerializer):
         write_only = True,
     )
 
+    quantity = serializers.IntegerField(min_value=1)
+
     user = serializers.PrimaryKeyRelatedField(read_only=True)
+
+    item, created = CollectionItem.objects.get_or_create(
+        user=user,
+        figure = figure,
+        defaults={'quantity': 1}
+    )
 
     class Meta:
         model = CollectionItem
