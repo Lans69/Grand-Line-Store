@@ -22,10 +22,14 @@ class Figure(models.Model):
 class CollectionItem(models.Model):
     user = models.ForeignKey(User, on_delete=models.CASCADE)
     figure = models.ForeignKey(Figure, on_delete=models.CASCADE)
+
     quantity = models.PositiveIntegerField(
         default=1,
         validators=[MinValueValidator(1)]
     )
+
+
+
 
     class Meta:
         constraints = [
