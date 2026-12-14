@@ -1,4 +1,4 @@
-from .models import Figure, CollectionItem
+from .models import Figure, CollectionItem, User, TradeFigure
 from rest_framework import serializers
 
 class FigureSerializer(serializers.ModelSerializer):
@@ -43,3 +43,55 @@ class CollectionSerializer(serializers.ModelSerializer):
             item.save(update_fields=['quantity'])
 
         return item
+
+class UserSerializer(serializers.ModelSerializer):
+
+    class Meta:
+        model = User
+        fields = '__all__'
+
+
+
+class TradeFigureSerializer(serializers.ModelSerializer):
+
+    item = CollectionSerializer(read_only=True)
+
+    item_id = serializers.PrimaryKeyRelatedField(
+        queryset = CollectionItem.objects.all(),
+        source = 'item',
+        write_only = True
+    )
+
+    quantity = serializers.IntegerField(min_value=1)
+
+    sender_id = serializers.PrimaryKeyRelatedField(
+        queryset = User.objects.all(),
+        source = 'sender',
+        write_only = True,
+    )
+
+    recipient_id = serializers.PrimaryKeyRelatedField(
+        queryset = User.objects.all(),
+        source = 'recipient',
+        write_only = True,
+    )
+
+    class Meta:
+        model = TradeFigure
+        fields = '__all__'
+
+    def create(self, validated_data):
+        sender = validated_data.pop('sender_id')
+        recipient = validated_data.pop('recipient_id')
+        figure = validated_data.pop('item_id')
+        quantity = validated_data.pop('quantity', 1)
+
+
+        trade = TradeFigure.objects.create(
+            sender = sender,
+            recipient = recipient,
+            item = figure,
+            quantity = quantity,
+        )
+
+        return trade

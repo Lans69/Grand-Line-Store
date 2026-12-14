@@ -28,9 +28,6 @@ class CollectionItem(models.Model):
         validators=[MinValueValidator(1)]
     )
 
-
-
-
     class Meta:
         constraints = [
             models.UniqueConstraint(
@@ -41,3 +38,21 @@ class CollectionItem(models.Model):
 
     def __str__(self):
         return f"{self.user.username} - {self.figure.name} x {self.quantity}"
+
+
+class TradeFigure(models.Model):
+    sender = models.ForeignKey(User, on_delete=models.CASCADE)
+    recipient = models.ForeignKey(User, on_delete=models.CASCADE)
+    item = models.ForeignKey(Figure, on_delete=models.CASCADE)
+    created_at = models.DateField(auto_now_add=True)
+    quantity = models.PositiveIntegerField(
+        default=1,
+        validators=[MinValueValidator(1)]
+    )
+
+    def __str__(self):
+        return f'{self.sender.username} - {self.recipient.username} - {self.item.name} - {self.quantity}'
+
+
+
+

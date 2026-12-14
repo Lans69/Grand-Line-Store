@@ -5,8 +5,8 @@ from django.shortcuts import render
 from rest_framework.response import Response
 from rest_framework.generics import ListAPIView, ListCreateAPIView
 
-from .models import Figure, CollectionItem, User
-from .serializers import FigureSerializer, CollectionSerializer
+from .models import Figure, CollectionItem, User, TradeFigure
+from .serializers import FigureSerializer, CollectionSerializer, TradeFigureSerializer
 
 
 class FigureListView(ListAPIView):
@@ -30,4 +30,13 @@ class AddFigureInCollectionView(ListCreateAPIView):
         user = User.objects.first()
         serializer.save(user=user)
 
+
+class TradeFigureView(ListCreateAPIView):
+
+    queryset = TradeFigure.objects.all()
+    serializer_class = TradeFigureSerializer
+
+    def perform_create(self, serializer):
+        user = User.objects.get(telegram_id=self.request.user_id)
+        serializer.save(user=user)
 
