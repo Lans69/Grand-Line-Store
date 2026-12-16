@@ -37,6 +37,8 @@ class TradeFigureView(ListCreateAPIView):
     serializer_class = TradeFigureSerializer
 
     def perform_create(self, serializer):
-        user = User.objects.get(telegram_id=self.request.user_id)
-        serializer.save(user=user)
+        user = User.objects.get(
+            telegram_id=self.request.user_id
+        )
+        serializer.save(sender=user)
 

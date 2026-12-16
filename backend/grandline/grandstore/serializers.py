@@ -1,3 +1,5 @@
+from django.core.validators import MinValueValidator
+
 from .models import Figure, CollectionItem, User, TradeFigure
 from rest_framework import serializers
 
@@ -54,20 +56,23 @@ class UserSerializer(serializers.ModelSerializer):
 
 class TradeFigureSerializer(serializers.ModelSerializer):
 
-    item = CollectionSerializer(read_only=True)
+    # item = CollectionSerializer(read_only=True)
 
-    item_id = serializers.PrimaryKeyRelatedField(
+    # sender_id = serializers.PrimaryKeyRelatedField(
+    #     queryset = User.objects.all(),
+    #     source = 'sender',
+    #     write_only = True,
+    # )
+
+    sender_figure = serializers.PrimaryKeyRelatedField(
         queryset = CollectionItem.objects.all(),
-        source = 'item',
-        write_only = True
+        source = 'offered_item',
+        write_only = True,
     )
 
-    quantity = serializers.IntegerField(min_value=1)
-
-    sender_id = serializers.PrimaryKeyRelatedField(
-        queryset = User.objects.all(),
-        source = 'sender',
-        write_only = True,
+    quantity_sender = serializers.IntegerField(
+        source = 'quantity_offered',
+        min_value=1
     )
 
     recipient_id = serializers.PrimaryKeyRelatedField(
@@ -76,22 +81,60 @@ class TradeFigureSerializer(serializers.ModelSerializer):
         write_only = True,
     )
 
+    recipient_figure = serializers.PrimaryKeyRelatedField(
+        queryset = CollectionItem.objects.all(),
+        source = 'requested_item',
+        write_only = True,
+    )
+
+    quantity_recipient = serializers.IntegerField(
+        source = 'quantity_requested',
+        min_value=1
+    )
+
+
+    def validate(self, attrs):
+        request = self.context['request']
+
+        sender = User.objects.filter(
+            telegram_id=request.user_id
+        ).first()
+
+        if sender is None:
+            raise serializers.ValidationError(
+                'Отправитель не найден'
+            )
+
+        offered_item = attrs['offered_item']
+        requested_item = attrs['requested_item']
+        recipient = attrs['recipient']
+
+        if offered_item.user_id != sender.id:
+            raise serializers.ValidationError(
+                'Предлагаемая фигурка не принадлежит отправителю'
+            )
+
+        if requested_item.user_id != recipient.id:
+            raise serializers.ValidationError(
+                'Запрашиваемая фигурка не принадлежит получателю'
+            )
+
+        return attrs
+
     class Meta:
         model = TradeFigure
-        fields = '__all__'
+        fields = (
+            'id',
+            'sender_figure',
+            'quantity_sender',
+            'recipient_id',
+            'recipient_figure',
+            'quantity_recipient',
+            'created_at',
+            'status'
 
-    def create(self, validated_data):
-        sender = validated_data.pop('sender_id')
-        recipient = validated_data.pop('recipient_id')
-        figure = validated_data.pop('item_id')
-        quantity = validated_data.pop('quantity', 1)
-
-
-        trade = TradeFigure.objects.create(
-            sender = sender,
-            recipient = recipient,
-            item = figure,
-            quantity = quantity,
         )
 
-        return trade
+        read_only_fields = ('id', 'status', 'created_at')
+
+    # ModelSerializer.create()

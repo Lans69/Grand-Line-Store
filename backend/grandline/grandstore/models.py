@@ -40,18 +40,57 @@ class CollectionItem(models.Model):
         return f"{self.user.username} - {self.figure.name} x {self.quantity}"
 
 
+class Status(models.TextChoices):
+    PENDING = 'pending', 'Ожидает ответа'
+    ACCEPTED = 'accepted', 'Принят'
+    REJECTED = 'rejected', 'Отклонён'
+
 class TradeFigure(models.Model):
-    sender = models.ForeignKey(User, on_delete=models.CASCADE)
-    recipient = models.ForeignKey(User, on_delete=models.CASCADE)
-    item = models.ForeignKey(Figure, on_delete=models.CASCADE)
-    created_at = models.DateField(auto_now_add=True)
-    quantity = models.PositiveIntegerField(
+
+    sender = models.ForeignKey(
+        User,
+        on_delete=models.CASCADE,
+        related_name='sent_trades'
+    )
+
+    recipient = models.ForeignKey(
+        User,
+        on_delete=models.CASCADE,
+        related_name='received_trades'
+    )
+
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    status = models.CharField(
+        max_length=10,
+        choices=Status.choices,
+        default=Status.PENDING,
+    )
+
+    offered_item = models.ForeignKey(
+        CollectionItem,
+        on_delete=models.CASCADE,
+        related_name='offered_item'
+    )
+
+    quantity_offered = models.PositiveIntegerField(
+        default = 1,
+        validators = [MinValueValidator(1)]
+    )
+
+    requested_item = models.ForeignKey(
+        CollectionItem,
+        on_delete = models.CASCADE,
+        related_name='requested_item'
+    )
+
+    quantity_requested = models.PositiveIntegerField(
         default=1,
         validators=[MinValueValidator(1)]
     )
 
     def __str__(self):
-        return f'{self.sender.username} - {self.recipient.username} - {self.item.name} - {self.quantity}'
+        return f'{self.sender.username} отправил на обмен: {self.offered_item.figure}-{self.quantity_offered} шт. Пользователю {self.recipient.username} взамен на {self.requested_item.figure} - {self.quantity_requested} шт.'
 
 
 
