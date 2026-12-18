@@ -22,6 +22,7 @@ class CollectionSerializer(serializers.ModelSerializer):
     )
 
     quantity = serializers.IntegerField(min_value=1)
+
     user = serializers.PrimaryKeyRelatedField(read_only=True)
 
     class Meta:
